@@ -1,0 +1,12 @@
+# Suki Test Environment (Python 3.12+)
+# PyTorch is installed separately in setup_new_vm.sh (GPU/CPU wheels).
+numpy>=1.26,<3
+pillow>=10.0
+opencv-python>=4.8
+imageio>=2.34
+imageio-ffmpeg>=0.4.9
+tqdm>=4.66
+# Optional – only needed if you use mini_test_ui.py
+gradio==4.36.1
+# Optional – only if you want to call predict.py instead of simple_talking_head.py
+cog>=0.8.6
