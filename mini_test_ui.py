@@ -37,4 +37,4 @@ with gr.Blocks() as demo:
     go = gr.Button("Generate")
     out_vid = gr.Video(label="Result"); out_msg = gr.Textbox(label="Status", interactive=False)
     go.click(fn=generate, inputs=[txt, use_default, img], outputs=[out_vid, out_msg])
-demo.launch(share=True)
+demo.launch(share=True, show_api=False)

@@ -10,3 +10,6 @@ tqdm>=4.66
 gradio==4.36.1
 # Optional – only if you want to call predict.py instead of simple_talking_head.py
 cog>=0.8.6
+
+librosa==0.10.2.post1
+soundfile>=0.12
